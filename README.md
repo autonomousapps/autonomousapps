@@ -19,6 +19,13 @@ I am also a [Gradle Fellow](https://gradle.org/fellowship/).
 
 ### Testimonials
 
+**[Ward Bonnefond](https://www.linkedin.com/in/ward-bonnefond/), Staff Engineer, Duolingo**
+> Working with Tony has been a pleasure. He has deep expertise in Gradle and the JVM, and is able to quickly identify
+> ways to improve both build performance and maintainability at scale. With his help, I was able to identify, reduce,
+> and prevent unnecessary dependencies and version sprawl, make full use of DAGP for ongoing build health monitoring,
+> enable Isolated Projects for faster Gradle syncs, and much more. He’s knowledgeable, dependable, and a great person
+> to work with on anything build-related.
+
 **[Yissachar Radcliffe](https://www.linkedin.com/in/yissachar-radcliffe-5aa2bb7a/), Staff Engineer, Block**
 > You are such a strong engineer and a pleasure to work with. You were literally the reason the cash-server migration 
 > was possible.
